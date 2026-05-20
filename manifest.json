@@ -1,0 +1,10 @@
+{
+    "id": "obsidian-to-jira",
+    "name": "Export to JIRA",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Export the current note to JIRA Wiki Markup. Large code blocks are extracted as attachment files; images are packaged alongside them.",
+    "author": "Patrique Legault",
+    "authorUrl": "",
+    "isDesktopOnly": true
+}
